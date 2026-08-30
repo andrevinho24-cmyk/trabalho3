@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulário de cadastro">
+    <title>Cadastro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <section class="cartao">
+            <header class="cabecalho">
+                <span class="marca">
+               <img src="patch-brasao-do-exercito-brasileiro-9x75-cm-cod-2236-01-668ef492749fb-removebg-preview.png" alt="Logo">
+                </span>
+                <h1>Cadastre-se</h1>
+                <h3>Campo de alistamento</h3>
+                <p>Preencha seus dados para concluir o cadastro.</p>
+            </header>
+
+            <form>
+                <div class="conteudo">
+                    <div class="campo">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo"
+                            autocomplete="name" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="voce@exemplo.com"
+                            autocomplete="email" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="senha">Senha</label>
+                        <input type="password" id="senha" name="senha" placeholder="Mínimo de 8 caracteres"
+                            autocomplete="new-password" minlength="8" required>
+                    </div>
+
+                    <div class="linha">
+                        <div class="campo">
+                            <label for="tel">Telefone</label>
+                            <input type="tel" id="tel" name="tel" placeholder="99 99999-9999" autocomplete="tel">
+                        </div>
+
+                        <div class="campo">
+                            <label for="data">Data de nascimento</label>
+                            <input type="date" id="data" name="data">
+                        </div>
+                    </div>
+
+                    <fieldset class="campo sexo">
+                        <legend>Sexo</legend>
+                        <div class="opcoes">
+                            <label class="opcao" for="masculino">
+                                <input type="radio" id="masculino" name="sexo" value="masculino">
+                                <span>Masculino</span>
+                            </label>
+                            <label class="opcao" for="feminino">
+                                <input type="radio" id="feminino" name="sexo" value="feminino">
+                                <span>Feminino</span>
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <div class="campo">
+                        <label for="estado">Estado</label>
+                        <input type="text" list="estados" id="estado" name="estado"
+                            placeholder="Digite ou escolha seu estado" autocomplete="address-level1" required>
+                        <datalist id="estados">
+                            <option value="Acre"></option>
+                            <option value="Alagoas"></option>
+                            <option value="Amapá"></option>
+                            <option value="Amazonas"></option>
+                            <option value="Bahia"></option>
+                            <option value="Ceará"></option>
+                            <option value="Distrito Federal"></option>
+                            <option value="Espírito Santo"></option>
+                            <option value="Goiás"></option>
+                            <option value="Maranhão"></option>
+                            <option value="Mato Grosso"></option>
+                            <option value="Mato Grosso do Sul"></option>
+                            <option value="Minas Gerais"></option>
+                            <option value="Pará"></option>
+                            <option value="Paraíba"></option>
+                            <option value="Paraná"></option>
+                            <option value="Pernambuco"></option>
+                            <option value="Piauí"></option>
+                            <option value="Rio de Janeiro"></option>
+                            <option value="Rio Grande do Norte"></option>
+                            <option value="Rio Grande do Sul"></option>
+                            <option value="Rondônia"></option>
+                            <option value="Roraima"></option>
+                            <option value="Santa Catarina"></option>
+                            <option value="São Paulo"></option>
+                            <option value="Sergipe"></option>
+                            <option value="Tocantins"></option>
+                        </datalist>
+                    </div>
+                </div>
+
+                <div class="button">
+                    <button type="submit" class="primario">Cadastrar</button>
+                    <button type="reset" class="secundario">Limpar</button>
+                </div>
+            </form>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Cadastro. Todos os direitos reservados.</p>
+            <img src="prod_4208_412883937-500x500-removebg-preview.png" alt="Logo">
+        </footer>
+    </main>
+</body>
+
+</html>
